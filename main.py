@@ -21,7 +21,7 @@ app.add_middleware(
 
 client = anthropic.Anthropic(api_key=os.getenv("ANTHROPIC_API_KEY"))
 
-DATABASE_URL = os.getenv("DATABASE_URL", "postgresql://postgres:1234@localhost:5432/classroomai_db")
+DATABASE_URL = os.getenv("DATABASE_URL")
 
 
 # ── Database setup ─────────────────────────────────────────────────────────────
